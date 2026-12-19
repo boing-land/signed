@@ -1,6 +1,6 @@
 @font-face{font-family:"DM Serif Display";src:url(../fonts/dm-serif-display-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Libre Baskerville";src:url(../fonts/libre-baskerville-400.woff2) format("woff2");font-weight:400;font-display:swap}
-/* boing.land Â· one stylesheet for every page */
+/* unfunded.ai Â· one stylesheet for every page */
 @font-face{font-family:SF;src:url(../fonts/SFProDisplay-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:SF;src:url(../fonts/SFProDisplay-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:SF;src:url(../fonts/SFProDisplay-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -335,7 +335,7 @@ a.inl{border-bottom:2px solid var(--red)}
 @media (hover:hover){.tip-circle:hover .tip-go{color:var(--red)}}
 @media (max-width:700px){.tip{padding:4px 0 48px;flex-direction:row;align-items:center;justify-content:center}.tip-circle{width:270px;height:270px;padding:0 30px}.tip-h{font-size:17px}.tip-ic{width:38px;height:44px;margin-bottom:14px}}
 
-/* Setup pages (boing.land/<app>/setup): a small map of how the pieces fit, beside one numbered path.
+/* Setup pages (unfunded.ai/<app>/setup): a small map of how the pieces fit, beside one numbered path.
    The step in view and its piece of the map light up in boing orange. On a phone the map is a sticky strip. */
 .su-top{max-width:var(--content,1080px);margin:0 auto;padding:56px 0 28px}
 .su-top h1{margin:0;font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1}
